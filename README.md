@@ -10,15 +10,22 @@ composition for buildable Keycloak.
 
 ## Stack contract
 
-- [Keycloak stack on Wodby](https://wodby.com/stacks/keycloak)
+- [Keycloak (buildable) stack on Wodby](https://wodby.com/stacks/keycloak-buildable)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
-- [Keycloak stack guide](https://wodby.com/docs/2.0/stacks/catalog/keycloak/)
+- [Keycloak (buildable) stack guide](https://wodby.com/docs/2.0/stacks/catalog/keycloak-buildable/)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
 
+## Start from a boilerplate
+
+Use one of the compatible boilerplates exposed by this stack's services to
+start with Wodby CI build configuration:
+
+- [Vanilla Keycloak](https://github.com/wodby/keycloak-boilerplate)
+
 ## Service definitions
 
-- [Buildable Keycloak service](https://github.com/wodby/service-keycloak-buildable)
+- [Keycloak (buildable) service](https://github.com/wodby/service-keycloak-buildable)
 - [PostgreSQL service](https://github.com/wodby/service-postgres)
 
 ## What's included
